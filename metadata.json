@@ -1,0 +1,6 @@
+{
+  "name": "Kick the Pol",
+  "description": "An interactive physics sandbox game featuring a ragdoll dummy, interactive tools (Hand drag/slap, Bouncy Balls, Explosive Grenades), impact coin rewards, custom sound synthesis, and high-velocity damage detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
